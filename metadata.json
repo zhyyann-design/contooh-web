@@ -1,0 +1,6 @@
+{
+  "name": "SENORUPA DIGITAL",
+  "description": "Studio desain undangan digital premium untuk momen pernikahan, lamaran, ulang tahun, dan perayaan bermakna Anda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
